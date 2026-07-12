@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Backend API Development Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <h1>Backend API Development Dashboard</h1>
+
+        <p>
+            Node.js • Express.js • REST API • Data Validation System
+        </p>
+
+    </header>
+
+
+    <!-- Main Dashboard -->
+
+    <main class="container">
+
+
+        <!-- Create User Section -->
+
+        <section class="card">
+
+            <h2>Create New User</h2>
+
+            <label>Name</label>
+
+            <input 
+                type="text" 
+                id="name"
+                placeholder="Enter user name">
+
+
+            <label>Role</label>
+
+            <select id="role">
+
+                <option value="">Select Role</option>
+
+                <option value="admin">
+                    Admin
+                </option>
+
+                <option value="user">
+                    User
+                </option>
+
+            </select>
+
+
+            <button onclick="createUser()">
+                Create User
+            </button>
+
+
+        </section>
+
+
+
+
+        <!-- Response Section -->
+
+        <section class="card">
+
+            <h2>API Response</h2>
+
+
+            <div id="statusBox">
+                Waiting for request...
+            </div>
+
+
+            <pre id="responseBox">
+No response yet
+            </pre>
+
+
+        </section>
+
+
+
+
+        <!-- Users Database Section -->
+
+        <section class="card full">
+
+
+            <div class="section-header">
+
+                <h2>
+                    Live User Database
+                </h2>
+
+
+                <button onclick="getUsers()">
+
+                    Load Users
+
+                </button>
+
+
+            </div>
+
+
+
+            <div id="usersContainer">
+
+                <!-- Users will appear here -->
+
+            </div>
+
+
+        </section>
+
+
+
+    </main>
+
+
+
+
+
+    <!-- Documentation -->
+
+    <footer>
+
+
+        <h3>
+            Project Philosophy
+        </h3>
+
+
+        <p>
+            "If it isn't documented, it doesn't exist."
+        </p>
+
+
+        <p>
+            "Build with Integrity. Validate Everything."
+        </p>
+
+
+    </footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

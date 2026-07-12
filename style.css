@@ -1,0 +1,458 @@
+/* ==========================================
+   Backend API Development Dashboard
+   Modern Dark UI Styling
+========================================== */
+
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+
+/* Body */
+
+body{
+
+    background:#0b1120;
+
+    color:white;
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+
+
+/* Header */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+.header h1{
+
+    font-size:38px;
+
+    color:#22d3ee;
+
+    text-shadow:
+    0 0 10px #22d3ee,
+    0 0 25px #22d3ee;
+
+}
+
+
+
+.header p{
+
+    margin-top:10px;
+
+    color:#94a3b8;
+
+    font-size:17px;
+
+}
+
+
+
+
+
+/* Main Container */
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+
+/* Card Design */
+
+.card{
+
+    background:
+    rgba(255,255,255,0.06);
+
+    border:1px solid
+    rgba(255,255,255,0.12);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 0 20px rgba(34,211,238,0.15);
+
+    transition:0.3s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 30px rgba(34,211,238,0.35);
+
+}
+
+
+
+
+/* Full Width Section */
+
+.full{
+
+    grid-column:
+    1 / -1;
+
+}
+
+
+
+
+/* Headings */
+
+h2{
+
+    color:#22d3ee;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Labels */
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    color:#cbd5e1;
+
+}
+
+
+
+/* Inputs */
+
+input,
+select{
+
+
+    width:100%;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:none;
+
+    outline:none;
+
+
+    background:#111827;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+
+    box-shadow:
+    0 0 10px #22d3ee;
+
+    border:1px solid #22d3ee;
+
+}
+
+
+
+
+/* Buttons */
+
+button{
+
+
+    margin-top:20px;
+
+    padding:13px 25px;
+
+
+    border:none;
+
+    border-radius:12px;
+
+
+    background:#22d3ee;
+
+    color:#001018;
+
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+
+    transform:scale(1.05);
+
+
+    box-shadow:
+    0 0 20px #22d3ee;
+
+
+}
+
+
+
+
+/* Section Header */
+
+.section-header{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+
+/* Response Box */
+
+#statusBox{
+
+
+    padding:15px;
+
+    border-radius:10px;
+
+    background:#111827;
+
+    margin-bottom:15px;
+
+    color:#facc15;
+
+    font-weight:bold;
+
+}
+
+
+
+#responseBox{
+
+
+    background:#020617;
+
+    padding:20px;
+
+    border-radius:12px;
+
+
+    color:#94a3b8;
+
+
+    min-height:150px;
+
+    overflow:auto;
+
+
+}
+
+
+
+
+
+/* User Cards */
+
+#usersContainer{
+
+
+    display:grid;
+
+    gap:15px;
+
+
+    margin-top:20px;
+
+}
+
+
+
+.user-card{
+
+
+    background:#111827;
+
+
+    padding:18px;
+
+
+    border-radius:15px;
+
+
+    border-left:5px solid #22d3ee;
+
+
+}
+
+
+
+.user-card h3{
+
+
+    color:#22d3ee;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+.user-card p{
+
+
+    color:#cbd5e1;
+
+    margin:5px 0;
+
+
+}
+
+
+
+
+
+/* Footer */
+
+footer{
+
+
+    margin-top:50px;
+
+
+    text-align:center;
+
+
+    padding:25px;
+
+
+    border-top:
+    1px solid rgba(255,255,255,0.1);
+
+
+}
+
+
+
+footer h3{
+
+
+    color:#22d3ee;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+footer p{
+
+
+    color:#94a3b8;
+
+    margin:8px;
+
+
+    font-style:italic;
+
+
+}
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:700px){
+
+
+    body{
+
+        padding:15px;
+
+    }
+
+
+
+    .header h1{
+
+        font-size:28px;
+
+    }
+
+
+
+    .section-header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+
+}
